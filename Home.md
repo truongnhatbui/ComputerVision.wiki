@@ -27,5 +27,7 @@ To build this solution, we should create a pipeline with two main parts.
 # Determine Key Outcome Metrics
 
 Healthy Adult Salmon Yield: Calculated as a percentage increase compared to populations using the previous unaided approach
+
 Time Saved: Calculated as a percentage of time saved compared to similar unaided
+
 Cost of Treatment: Calculated based on the average treatment cost per healthy adult salmon produced compared to unaided
